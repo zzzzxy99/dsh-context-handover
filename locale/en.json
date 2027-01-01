@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context handover",
+    "description": "Gives four-level reminders based on context-window usage (default 43/52/57/65%, adjustable in the panel). A small line under the composer shows \"Context handover · X% used · state\"; open it for Hand over now, Pause reminders, Resume reminders, Cancel draft, Adjust reminder levels, Clean up old cards, and a plain-language guide, plus an off-by-default \"Open the new session automatically after handover\" checkbox. Handover cards are plain text under the workspace's .dsh-handover/ folder. Hand over now first checks for unfinished background jobs, subagents or terminals (use --force to override when the user explicitly agrees), then creates a fresh session in the same workspace and hands it the card; the old chat is never deleted. No network access, no model calls, no automatic install or update; after disabling, the entry disappears and old records stay. Tested on DSH 0.4.0-rc.1 (full) and 0.4.0-rc.2 (main flows); other versions are untested."
+  }
+}
