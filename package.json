@@ -1,0 +1,51 @@
+{
+  "name": "dsh-context-handover",
+  "version": "0.6.0",
+  "license": "MIT",
+  "author": "阿拾制作",
+  "description": "Context-handover bundle for DSH: percentage context reminders, draft handover cards, user-confirmed successor session, custom thresholds, clean-up, and optional auto-open of the new session.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "TEMPLATE-v2.md",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "USER-GUIDE.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/context-handover.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.13.0",
+    "dsh": "^0.4.0-rc.1"
+  }
+}
